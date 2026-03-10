@@ -71,7 +71,7 @@ BACKEND_CORS_ORIGINS=["http://localhost:5173", "http://localhost:8000", "http://
 1. Клонировать репозиторий:
 
 ```bash
-git clone https://github.com/RainDmitriy/lab4_security
+git clone https://github.com/pavmil/lab4_paszi
 cd lab4_security
 ```
 
