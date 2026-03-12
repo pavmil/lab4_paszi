@@ -18,7 +18,7 @@ const Navbar: React.FC = () => {
         <span className={styles.snowflake}>❄️</span>
         <h2>
           <Link to="/" style={{ textDecoration: 'none', color: 'var(--primary-deepest)' }}>
-            News App
+            Pavel + Leo = 🤝
           </Link>
         </h2>
       </div>

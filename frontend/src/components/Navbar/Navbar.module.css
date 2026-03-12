@@ -1,5 +1,7 @@
 .navbar {
-  background: linear-gradient(135deg, var(--primary-lightest), var(--primary-light));
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.4), rgba(0, 229, 255, 0.25));
+  border-bottom: 1px solid rgba(125, 249, 255, 0.25);
+  backdrop-filter: blur(8px);
   padding: 1rem 2rem;
   box-shadow: 0 2px 8px var(--shadow);
   position: sticky;
@@ -11,7 +13,8 @@
 }
 
 .navbar h2 a {
-  color: var(--primary-deepest);
+  color: var(--text-primary);
+  text-shadow: 0 0 10px rgba(125, 249, 255, 0.45);
   font-weight: 700;
   letter-spacing: 0.5px;
 }

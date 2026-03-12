@@ -5,7 +5,7 @@
 }
 
 .btnGradient {
-  background: linear-gradient(135deg, var(--primary-mid), var(--primary-dark));
+  background: linear-gradient(135deg, var(--primary-light), var(--primary-mid));
   color: white;
   border: none;
   padding: 0.5rem 1rem;
@@ -17,9 +17,9 @@
 }
 
 .btnGradient:hover {
-  background: linear-gradient(135deg, var(--primary-dark), var(--primary-deepest));
+  background: linear-gradient(135deg, var(--primary-mid), var(--primary-dark));
   transform: translateY(-1px);
-  box-shadow: 0 4px 8px rgba(37, 63, 124, 0.3);
+  box-shadow: 0 0 16px rgba(0, 229, 255, 0.38);
 }
 
 .formGroup {
@@ -49,7 +49,7 @@
 .formGroup select:focus {
   outline: none;
   border-color: var(--primary-mid);
-  box-shadow: 0 0 0 2px rgba(87, 127, 205, 0.2);
+  box-shadow: 0 0 0 2px rgba(0, 229, 255, 0.25);
 }
 
 .newsListSkeleton {

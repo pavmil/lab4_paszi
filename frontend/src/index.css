@@ -1,15 +1,15 @@
 :root {
-  --primary-lightest: #9EC9E2;
-  --primary-light: #82A1D2;
-  --primary-mid: #577FCD;
-  --primary-dark: #253F7C;
-  --primary-deepest: #102254;
+  --primary-lightest: #4d2a80;
+  --primary-light: #7c3aed;
+  --primary-mid: #00e5ff;
+  --primary-dark: #00b8d9;
+  --primary-deepest: #0b1020;
 
-  --text-primary: #102254;
-  --text-secondary: #577FCD;
-  --bg-primary: #f8f9fa;
-  --border-color: #d1d5db;
-  --shadow: rgba(0, 0, 0, 0.05);
+  --text-primary: #e6f7ff;
+  --text-secondary: #7df9ff;
+  --bg-primary: #050816;
+  --border-color: #2a2f4a;
+  --shadow: rgba(0, 229, 255, 0.18);
 }
 
 * {
@@ -20,7 +20,7 @@
 
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background-color: var(--bg-primary);
+  background: radial-gradient(circle at top right, #1a0f3d 0%, #0a0f23 35%, var(--bg-primary) 70%);
   color: var(--text-primary);
   line-height: 1.6;
 }
@@ -32,24 +32,26 @@ a {
 }
 
 a:hover {
-  color: var(--primary-dark);
+  color: var(--text-secondary);
   text-decoration: underline;
 }
 
 button {
-  background-color: var(--primary-mid);
+  background: linear-gradient(135deg, var(--primary-light), var(--primary-mid));
   color: white;
   border: none;
   padding: 0.5rem 1rem;
   border-radius: 4px;
   cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.1s ease;
+  transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
   font-weight: 500;
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.25);
 }
 
 button:hover {
-  background-color: var(--primary-dark);
+  background: linear-gradient(135deg, var(--primary-mid), var(--primary-dark));
   transform: translateY(-1px);
+  box-shadow: 0 0 16px rgba(0, 229, 255, 0.4);
 }
 
 button:active {
@@ -59,6 +61,8 @@ button:active {
 input, textarea, select {
   padding: 0.5rem;
   border: 1px solid var(--border-color);
+  background-color: rgba(11, 16, 32, 0.75);
+  color: var(--text-primary);
   border-radius: 4px;
   font-size: 1rem;
   width: 100%;
@@ -68,5 +72,5 @@ input, textarea, select {
 input:focus, textarea:focus, select:focus {
   outline: none;
   border-color: var(--primary-mid);
-  box-shadow: 0 0 0 2px rgba(87, 127, 205, 0.2);
+  box-shadow: 0 0 0 2px rgba(0, 229, 255, 0.25);
 }
